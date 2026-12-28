@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=300&color=F7C948&center=true&vCenter=true&width=600&speed=10&lines=Hola%2C+soy+Nicolas+Parada!;Front-End+Developer;React+%2B+TypeScript+%7C+Vue+3+%7C+Sass" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=300&color=F7C948&center=true&vCenter=true&width=600&speed=10&lines=Hola%2C+soy+Nicolas+Parada!;Full+Stack+Developer;React+%2B+TypeScript+%7C+Vue+3+%7C+Sass" alt="Typing SVG" />
 </div>
 
 ---
@@ -8,12 +8,14 @@
 
 Desarrollador web con orientación Full Stack y experiencia práctica en el desarrollo de interfaces y aplicaciones utilizando React, TypeScript y tecnologías modernas de desarrollo web. He participado en proyectos colaborativos, proponiendo soluciones técnicas y colaborando con equipos multidisciplinarios. Conocimientos complementarios en Python, inteligencia artificial y servicios de Oracle Cloud Infrastructure, aplicados en el desarrollo de un asistente conversacional con arquitectura RAG. Enfoque orientado a la resolución de problemas y aprendizaje continuo.
 
-Terminé un bootcamp de Desarrollo Frontend Vue.js (Talento Digital - SENCE), una simulación laboral con un equipo en NoCountry participando del Hackaton G10 y un curso intensivo de Oracle Cloud Infrastructure Certified AI Foundations Associate. Estoy en búsqueda de mi primera oportunidad en IT.
+Terminé un bootcamp de Desarrollo Frontend Vue.js (Talento Digital - SENCE), una simulación laboral con un equipo en NoCountry participando del Hackaton G10 y un curso intensivo de Oracle Cloud Infrastructure Certified AI Foundations Associate.
+
+En esta etapa estoy llevando mi aprendizaje de forma autodidacta y poniéndolo a prueba con dos proyectos nuevos que estoy desarrollando: **GestionaTuRuta**, una app mobile-first para camioneros que registra fletes, abonos, gastos y combustible, y **ChecklistDominó**, una app de checklists para equipos de Domino's. Estoy en búsqueda de mi primera oportunidad en IT.
 
 - 📍 Santiago de Chile
-- 🎓 Front-End Developer
-- 🚀 Actualmente: React + TypeScript con NoCountry (MediFlow), mientras profundizo Tailwind CSS y shadcn.
-- 💡 Intereses: UI/UX, arquitectura de componentes, transformación digital, desarrollo Web en base a necesidades.
+- 🎓 Full Stack Developer
+- 🚀 Actualmente: Desarrollando GestionaTuRuta y ChecklistDominó.
+- 💡 Intereses: Experiencia de usuario, arquitectura de componentes, Desarrollo web, Desarrollo IA.
 - 📫 Contacto: <a href="https://www.linkedin.com/in/nicolasparadaarias"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
 
 
@@ -42,29 +44,36 @@ Terminé un bootcamp de Desarrollo Frontend Vue.js (Talento Digital - SENCE), un
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
+| [🚚 GestionaTuRuta](https://github.com/NicolasParadaA/GestionaTuRuta) | App web mobile-first para camioneros: registra fletes, abonos, gastos y combustible, y calcula saldo por viaje y rendimiento km/L | React 19, TypeScript, Vite, Tailwind CSS, PrimeReact, TanStack Query, Express, PostgreSQL, Drizzle ORM |
+| [📋 ChecklistDominó](https://github.com/NicolasParadaA/checklist-domino) | App web mobile-first para equipos de Domino's: administradores gestionan plantillas versionadas y trabajadores completan checklists con historial y auditoría | React 19, TypeScript, Vite, PrimeReact, Tailwind CSS, Supabase (Auth, PostgreSQL, RLS) |
 | [🏥 MediFlow](https://github.com/No-Country-simulation/G10-LATAM-equipo-8/) | Simulación laboral NoCountry: agente autónomo con IA para triaje de documentos clínicos. Dashboard de triaje (MVP en desarrollo) | React 19, TypeScript, Vite, Tailwind v4, shadcn/ui |                                                                       
 | [🤖 BimBam Buy Asistente Virtual](https://github.com/NicolasParadaA/challenge-alura-one) | Chatbot corporativo con RAG que responde preguntas frecuentes de colaboradores usando documentos oficiales de la empresa | Python, Streamlit, FastAPI, LangChain, ChromaDB, Groq, Docker, OCI |
 
 
 ---
-### ⭐ Proyecto en Desarrollo — MediFlow (NoCountry)                                               
-                                                                                                      
-   > **HealthTech · Simulación laboral · Equipo multidisciplinario (IA, backend Python, Oracle Cloud, 
- frontend)**                                                                                          
-                                                                                                      
-   Agente autónomo con IA para clasificar y triar documentos clínicos en centros de salud.            
-   Mi rol: **Desarrollador Frontend** (dashboard de triaje).                                          
-                                                                                                      
-   **¿Qué estoy construyendo?**                                                                       
-   - Dashboard de triaje con React 19, TypeScript, Vite, Tailwind CSS v4 y shadcn/ui.                 
-   - Consumo asíncrono con máquina de estados de petición (esperando/error/éxito), reintentos y       
- manejo de errores visible al usuario.                                                                
-   - Capa de servicios con contratos tipados + API simulada con latencia, para desarrollar en         
- paralelo al backend real.                                                                            
-   - Git en equipo: ramas de funcionalidad, Conventional Commits y sprints con organización de roles. 
-                                                                                                                                                                                      
-                                                                                                      
-   🔗 [Repositorio del equipo](https://github.com/No-Country-simulation/G10-LATAM-equipo-8/)
+### ⭐ Proyectos en Desarrollo
+
+#### 🚚 GestionaTuRuta
+
+> **Logística · App mobile-first para camioneros**
+
+App web para registrar fletes, abonos, gastos y combustible, con cálculo de saldo por viaje y rendimiento km/L. Incluye cuentas por usuario, papelera de 30 días y fletes terminados.
+
+- Stack: React 19, TypeScript, Vite, Tailwind CSS, PrimeReact y TanStack Query; backend con Express, PostgreSQL/Supabase, Drizzle ORM y Better Auth.
+- Desplegada en [gestionaturuta.duckdns.org](https://gestionaturuta.duckdns.org)
+
+🔗 [Repositorio](https://github.com/NicolasParadaA/GestionaTuRuta)
+
+#### 📋 ChecklistDominó
+
+> **Operaciones · App interna mobile-first para equipos de Domino's**
+
+App para administrar plantillas versionadas y asignaciones de checklists; los trabajadores completan desde su bandeja, con historial y auditoría opcional.
+
+- Stack: React 19, TypeScript, Vite, PrimeReact, Tailwind CSS y Supabase (Auth, PostgreSQL y RLS).
+- Demo funcional en Supabase alojado; desarrollo activo con funcionalidades pendientes.
+
+🔗 [Repositorio](https://github.com/NicolasParadaA/checklist-domino)
 
 ### 📊 Estadísticas de GitHub
 
